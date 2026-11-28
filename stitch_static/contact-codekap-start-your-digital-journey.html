@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact Us | CodeKap Technologies</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Hanken+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-fixed": "#f9debf",
+                        "primary-fixed": "#dce2f7",
+                        "on-tertiary-container": "#968065",
+                        "on-primary-fixed": "#141b2b",
+                        "tertiary": "#000000",
+                        "error": "#ba1a1a",
+                        "accent-gold-light": "#E6C76A",
+                        "surface-container-low": "#f6f3f4",
+                        "on-surface-variant": "#45464c",
+                        "on-surface": "#1b1b1d",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-dim": "#dcd9db",
+                        "on-secondary-container": "#626567",
+                        "on-primary-container": "#7d8497",
+                        "on-tertiary-fixed-variant": "#55442d",
+                        "primary-fixed-dim": "#c0c6db",
+                        "inverse-on-surface": "#f3f0f1",
+                        "surface-variant": "#e5e2e3",
+                        "tertiary-container": "#261906",
+                        "primary": "#000000",
+                        "outline-variant": "#c6c6cd",
+                        "tertiary-fixed-dim": "#dcc2a4",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e5e2e3",
+                        "outline": "#76777d",
+                        "accent-gold": "#D4AF37",
+                        "surface-bright": "#fcf8fa",
+                        "background": "#fcf8fa",
+                        "success-emerald": "#10B981",
+                        "secondary-fixed": "#e0e3e5",
+                        "surface-container-high": "#eae7e9",
+                        "primary-container": "#141b2b",
+                        "on-secondary-fixed-variant": "#444749",
+                        "surface-tint": "#575e70",
+                        "surface": "#fcf8fa",
+                        "on-secondary": "#ffffff",
+                        "inverse-surface": "#303031",
+                        "on-primary-fixed-variant": "#404758",
+                        "surface-container": "#f0edee",
+                        "inverse-primary": "#c0c6db",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed": "#191c1e",
+                        "on-tertiary-fixed": "#261906",
+                        "on-tertiary": "#ffffff",
+                        "text-muted": "#4B5563",
+                        "on-error-container": "#93000a",
+                        "on-background": "#1b1b1d",
+                        "on-error": "#ffffff",
+                        "secondary-fixed-dim": "#c4c7c9",
+                        "secondary": "#5c5f61",
+                        "secondary-container": "#e0e3e5",
+                        "border-subtle": "#E5E7EB"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-lg": "3rem",
+                        "gutter": "2rem",
+                        "section-padding": "8rem",
+                        "stack-sm": "0.5rem",
+                        "stack-md": "1.5rem",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Inter"],
+                        "headline-md": ["Hanken Grotesk"],
+                        "headline-xl": ["Hanken Grotesk"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Hanken Grotesk"],
+                        "label-sm": ["Inter"],
+                        "display-lg-mobile": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-sm": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .soft-elevation {
+            box-shadow: 0 4px 64px -12px rgba(0, 0, 0, 0.08);
+        }
+        .gold-border-hover:hover {
+            border-top: 2px solid #D4AF37;
+        }
+        .transition-cubic {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-container/80 backdrop-blur-md border-b border-outline-variant/30 h-20 transition-all duration-300">
+<div class="max-w-container-max mx-auto px-gutter flex justify-between items-center h-full">
+<a class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed" href="/">
+                CodeKap
+            </a>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all duration-300" href="#">Services</a>
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all duration-300" href="#">Case Studies</a>
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all duration-300" href="#">About</a>
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all duration-300" href="#">Pricing</a>
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all duration-300" href="#">Process</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="px-6 py-2 bg-primary text-on-primary font-label-sm uppercase tracking-wider transition-all duration-300 hover:opacity-80 active:scale-95">
+                    Get Started
+                </button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="py-section-padding bg-surface">
+<div class="max-w-container-max mx-auto px-gutter text-center">
+<span class="inline-block px-4 py-1 mb-stack-sm bg-surface-container-high rounded-full text-label-sm text-primary uppercase tracking-widest">
+                    Contact Us
+                </span>
+<h1 class="font-display-lg text-display-lg md:text-display-lg-mobile mb-stack-md text-primary">
+                    Let’s build something <span class="text-accent-gold">extraordinary</span> together.
+                </h1>
+<p class="max-w-2xl mx-auto text-body-lg text-on-surface-variant">
+                    Whether you’re a creative startup or a global enterprise, our team is ready to scale your technology vision with precision and reliability.
+                </p>
+</div>
+</section>
+<!-- Main Contact Grid -->
+<section class="pb-section-padding">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Form Column -->
+<div class="lg:col-span-7 bg-surface-container-lowest border border-outline-variant p-10 soft-elevation gold-border-hover transition-cubic">
+<h2 class="font-headline-md text-headline-md mb-stack-lg">Send an Inquiry</h2>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-label-sm font-label-sm uppercase text-on-surface-variant">Full Name</label>
+<input class="w-full bg-surface-container-low border-b border-outline-variant focus:border-primary focus:ring-0 px-4 py-3 transition-all duration-300" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-label-sm font-label-sm uppercase text-on-surface-variant">Company</label>
+<input class="w-full bg-surface-container-low border-b border-outline-variant focus:border-primary focus:ring-0 px-4 py-3 transition-all duration-300" placeholder="Enterprise Ltd." type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-label-sm font-label-sm uppercase text-on-surface-variant">Work Email</label>
+<input class="w-full bg-surface-container-low border-b border-outline-variant focus:border-primary focus:ring-0 px-4 py-3 transition-all duration-300" placeholder="john@company.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="text-label-sm font-label-sm uppercase text-on-surface-variant">Service Interest</label>
+<select class="w-full bg-surface-container-low border-b border-outline-variant focus:border-primary focus:ring-0 px-4 py-3 transition-all duration-300">
+<option>Cloud Infrastructure</option>
+<option>Custom Software Development</option>
+<option>AI &amp; Machine Learning</option>
+<option>UI/UX Design Strategy</option>
+<option>Technical Consulting</option>
+</select>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-label-sm font-label-sm uppercase text-on-surface-variant">Your Message</label>
+<textarea class="w-full bg-surface-container-low border-b border-outline-variant focus:border-primary focus:ring-0 px-4 py-3 transition-all duration-300" placeholder="Tell us about your project goals..." rows="4"></textarea>
+</div>
+<div class="flex items-center justify-between pt-4">
+<p class="text-label-sm text-on-surface-variant">Typically responds within 24 hours.</p>
+<button class="px-10 py-4 bg-primary text-on-primary font-label-sm uppercase tracking-wider transition-all duration-300 hover:opacity-90 active:scale-95 flex items-center gap-2" type="submit">
+                                    Send Inquiry
+                                    <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</button>
+</div>
+</form>
+</div>
+<!-- Info Column -->
+<div class="lg:col-span-5 space-y-gutter">
+<!-- Direct Contact Card -->
+<div class="bg-surface-container-lowest border border-outline-variant p-8 soft-elevation transition-cubic">
+<h3 class="font-headline-md text-headline-md mb-stack-md text-primary">Direct Contact</h3>
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container flex items-center justify-center rounded-full text-accent-gold">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<p class="text-label-sm font-label-sm uppercase text-on-surface-variant">Phone</p>
+<p class="text-body-lg font-semibold">+91 11 4050 6070</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 bg-surface-container flex items-center justify-center rounded-full text-accent-gold">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="text-label-sm font-label-sm uppercase text-on-surface-variant">Email</p>
+<p class="text-body-lg font-semibold">contact@codekap.com</p>
+</div>
+</div>
+<button class="w-full py-4 border border-success-emerald text-success-emerald font-label-sm uppercase tracking-wider hover:bg-success-emerald hover:text-white transition-all duration-300 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">chat_bubble</span>
+                                    Chat via WhatsApp
+                                </button>
+</div>
+</div>
+<!-- Consultation Booking -->
+<div class="bg-primary text-on-primary p-8 soft-elevation group cursor-pointer transition-cubic overflow-hidden relative">
+<div class="relative z-10">
+<h3 class="font-headline-md text-headline-md mb-2">Book a Strategy Session</h3>
+<p class="text-on-primary-container mb-6 opacity-80">Skip the inbox. Pick a slot that works for you and our architects.</p>
+<button class="px-8 py-3 bg-accent-gold text-white font-label-sm uppercase tracking-wider transition-all duration-300 group-hover:scale-105">
+                                    Schedule Now
+                                </button>
+</div>
+<span class="material-symbols-outlined absolute -bottom-4 -right-4 text-[120px] opacity-10 pointer-events-none group-hover:rotate-12 transition-transform duration-500">event_available</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Location & Map Section -->
+<section class="py-section-padding bg-surface-container-low border-y border-outline-variant/30">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-lg items-center">
+<div>
+<h2 class="font-headline-xl text-headline-xl mb-stack-md text-primary">Headquarters</h2>
+<div class="space-y-4 mb-stack-lg">
+<p class="text-body-lg text-on-surface-variant flex items-start gap-3">
+<span class="material-symbols-outlined text-accent-gold">location_on</span>
+                                CodeKap Tower, Level 12, Cyber Hub Area,<br/>New Delhi, Delhi 110001, India
+                            </p>
+<p class="text-body-lg text-on-surface-variant flex items-start gap-3">
+<span class="material-symbols-outlined text-accent-gold">schedule</span>
+                                Mon — Fri: 9:00 AM — 6:00 PM IST
+                            </p>
+</div>
+<!-- Trust Reminders -->
+<div class="border-t border-outline-variant pt-8">
+<p class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant mb-4">Certified &amp; Registered</p>
+<div class="flex flex-wrap gap-4">
+<div class="flex items-center gap-2 bg-surface px-4 py-2 border border-outline-variant">
+<span class="material-symbols-outlined text-accent-gold text-[18px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-label-sm">ISO 27001:2022</span>
+</div>
+<div class="flex items-center gap-2 bg-surface px-4 py-2 border border-outline-variant">
+<span class="material-symbols-outlined text-accent-gold text-[18px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-label-sm">GST Registered</span>
+</div>
+<div class="flex items-center gap-2 bg-surface px-4 py-2 border border-outline-variant">
+<span class="material-symbols-outlined text-accent-gold text-[18px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-label-sm">NASSCOM Member</span>
+</div>
+</div>
+</div>
+</div>
+<div class="h-[500px] bg-surface-container-high soft-elevation relative overflow-hidden">
+<img class="w-full h-full object-cover grayscale brightness-95 opacity-80" data-alt="A high-quality, professional aerial architectural map of New Delhi, India, emphasizing a modern business district with sleek skyscrapers and clean street layouts. The color palette is muted and sophisticated, with subtle gold accents highlighting key landmarks to match the CodeKap corporate brand identity. The mood is authoritative and structured, following a clean, light-mode minimalist aesthetic." data-location="New Delhi, India" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDE0mt6xpf500WAjtxPpI1ViWtEgNZi7XA-NQII2ML1k68ZewGG4ksURaeN9N5vBcLQMUSR2J82TB3Rlvb4BHYk2lkbkWPAnT4Mbz8nm6XfP8jAgj1zCwQMdXjpfeHItuIpE5zR8WUB6YyOrd9Zy4X3AhToola-_-VXeE4055qdOb5kBsbI9au4DL73FfmKHcIye3-Gr1agE7WJheZlRxRJ2vFpBoEamWWxEhjoXsqmyF0hDPCpWF3NpWDIHRPRqe63Rmxh7UGEpqpV"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface/20 to-transparent pointer-events-none"></div>
+<div class="absolute bottom-6 left-6 bg-surface p-4 border border-outline-variant soft-elevation">
+<p class="font-headline-md text-[20px] text-primary">Delhi Office</p>
+<p class="text-label-sm text-on-surface-variant">View on Google Maps</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Trust CTA -->
+<section class="py-section-padding bg-surface">
+<div class="max-w-container-max mx-auto px-gutter text-center border-t border-outline-variant/30 pt-section-padding">
+<div class="inline-block mb-stack-md">
+<img class="h-20 w-auto opacity-40 mx-auto" data-alt="A minimalist tech logo pattern featuring geometric C and K shapes in a sophisticated gold and charcoal color palette, representing CodeKap's premium corporate identity. The background is a pristine white, creating a luxurious and professional visual atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmJ7ydOVdYxJEdjIGkBXXbmXKJrLxaKvplWT9G7vTdj-e7hitAqbww71n3y0zRrEgw6YCe9PqN-MZxNzUkHBw7l2dt6jOMEa48tcooW3mHTcLkb0x26J5r5pwpAB0sdcbvb8c7o8x4r3XTUwg0oczf1nAR-gcMmfOHASWXLXTRY9boDY8c2oVQAu7Y2qOI-OmZwkssxqd0BFo8jFlLGdVKW2HPNWQZ54Grd0ky_u6dtWUCZc2Rw34TYdfNA0bWaufOwPn2KNPjjMNd"/>
+</div>
+<h3 class="font-headline-md text-headline-md mb-stack-sm text-primary">Join our tech insights</h3>
+<p class="text-body-md text-on-surface-variant mb-stack-lg max-w-xl mx-auto">Subscribe to our monthly newsletter for insights on enterprise digital transformation and creative agility.</p>
+<div class="flex flex-col md:flex-row gap-4 justify-center max-w-md mx-auto">
+<input class="flex-1 bg-surface-container-low border-b border-outline-variant focus:border-primary focus:ring-0 px-4 py-3" placeholder="Enter your email" type="email"/>
+<button class="px-8 py-3 bg-tertiary text-white font-label-sm uppercase tracking-wider hover:bg-opacity-80 transition-all">Subscribe</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant w-full py-section-padding">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-stack-lg">
+<div class="col-span-1 md:col-span-1">
+<div class="text-headline-md font-headline-md text-primary mb-stack-md">CodeKap</div>
+<p class="text-body-md text-on-surface-variant leading-relaxed">
+                    Bridging creative agility with corporate reliability through elite engineering and strategic design.
+                </p>
+</div>
+<div class="space-y-4">
+<p class="font-label-sm uppercase tracking-widest text-primary">Company</p>
+<ul class="space-y-2">
+<li><a class="text-body-md text-on-surface-variant hover:text-accent-gold transition-transform duration-200 hover:translate-x-1 inline-block" href="#">Services</a></li>
+<li><a class="text-body-md text-on-surface-variant hover:text-accent-gold transition-transform duration-200 hover:translate-x-1 inline-block" href="#">Case Studies</a></li>
+<li><a class="text-body-md text-on-surface-variant hover:text-accent-gold transition-transform duration-200 hover:translate-x-1 inline-block" href="#">About Us</a></li>
+<li><a class="text-body-md text-on-surface-variant hover:text-accent-gold transition-transform duration-200 hover:translate-x-1 inline-block" href="#">Contact</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<p class="font-label-sm uppercase tracking-widest text-primary">Legal</p>
+<ul class="space-y-2">
+<li><a class="text-body-md text-on-surface-variant hover:text-accent-gold transition-transform duration-200 hover:translate-x-1 inline-block" href="#">Privacy Policy</a></li>
+<li><a class="text-body-md text-on-surface-variant hover:text-accent-gold transition-transform duration-200 hover:translate-x-1 inline-block" href="#">Terms of Service</a></li>
+<li><a class="text-body-md text-on-surface-variant hover:text-accent-gold transition-transform duration-200 hover:translate-x-1 inline-block" href="#">Cookie Policy</a></li>
+<li class="text-body-md text-on-surface-variant opacity-60">Legal Name: CodeKap Enterprise Solutions Pvt Ltd</li>
+</ul>
+</div>
+<div class="space-y-4">
+<p class="font-label-sm uppercase tracking-widest text-primary">Social</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 border border-outline-variant flex items-center justify-center hover:border-accent-gold hover:text-accent-gold transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">public</span>
+</a>
+<a class="w-10 h-10 border border-outline-variant flex items-center justify-center hover:border-accent-gold hover:text-accent-gold transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">work</span>
+</a>
+<a class="w-10 h-10 border border-outline-variant flex items-center justify-center hover:border-accent-gold hover:text-accent-gold transition-all" href="#">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</a>
+</div>
+<div class="pt-4">
+<p class="text-body-md text-on-surface-variant font-semibold">Delhi, India</p>
+<p class="text-label-sm text-on-surface-variant opacity-60">HQ Location</p>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-gutter mt-stack-lg pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-body-md text-on-surface-variant opacity-70">
+                © 2024 CodeKap Technologies. All rights reserved. CIN: U72900DL2024PTC123456
+            </p>
+<div class="flex gap-6">
+<span class="text-label-sm text-on-surface-variant uppercase tracking-widest">Growth Driven</span>
+<span class="text-label-sm text-on-surface-variant uppercase tracking-widest">Authority</span>
+</div>
+</div>
+</footer>
+<script>
+        // Micro-interactions for form inputs
+        document.querySelectorAll('input, textarea, select').forEach(element => {
+            element.addEventListener('focus', () => {
+                element.parentElement.querySelector('label')?.classList.add('text-primary');
+            });
+            element.addEventListener('blur', () => {
+                element.parentElement.querySelector('label')?.classList.remove('text-primary');
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('h-16', 'shadow-sm');
+                nav.classList.remove('h-20');
+            } else {
+                nav.classList.add('h-20');
+                nav.classList.remove('h-16', 'shadow-sm');
+            }
+        });
+    </script>
+</body></html>

@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>CodeKap | Insights &amp; Perspectives</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Hanken+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed": "#f9debf",
+                    "primary-fixed": "#dce2f7",
+                    "on-tertiary-container": "#968065",
+                    "on-primary-fixed": "#141b2b",
+                    "tertiary": "#000000",
+                    "error": "#ba1a1a",
+                    "accent-gold-light": "#E6C76A",
+                    "surface-container-low": "#f6f3f4",
+                    "on-surface-variant": "#45464c",
+                    "on-surface": "#1b1b1d",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#dcd9db",
+                    "on-secondary-container": "#626567",
+                    "on-primary-container": "#7d8497",
+                    "on-tertiary-fixed-variant": "#55442d",
+                    "primary-fixed-dim": "#c0c6db",
+                    "inverse-on-surface": "#f3f0f1",
+                    "surface-variant": "#e5e2e3",
+                    "tertiary-container": "#261906",
+                    "primary": "#000000",
+                    "outline-variant": "#c6c6cd",
+                    "tertiary-fixed-dim": "#dcc2a4",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#e5e2e3",
+                    "outline": "#76777d",
+                    "accent-gold": "#D4AF37",
+                    "surface-bright": "#fcf8fa",
+                    "background": "#fcf8fa",
+                    "success-emerald": "#10B981",
+                    "secondary-fixed": "#e0e3e5",
+                    "surface-container-high": "#eae7e9",
+                    "primary-container": "#141b2b",
+                    "on-secondary-fixed-variant": "#444749",
+                    "surface-tint": "#575e70",
+                    "surface": "#fcf8fa",
+                    "on-secondary": "#ffffff",
+                    "inverse-surface": "#303031",
+                    "on-primary-fixed-variant": "#404758",
+                    "surface-container": "#f0edee",
+                    "inverse-primary": "#c0c6db",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed": "#191c1e",
+                    "on-tertiary-fixed": "#261906",
+                    "on-tertiary": "#ffffff",
+                    "text-muted": "#4B5563",
+                    "on-error-container": "#93000a",
+                    "on-background": "#1b1b1d",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#c4c7c9",
+                    "secondary": "#5c5f61",
+                    "secondary-container": "#e0e3e5",
+                    "border-subtle": "#E5E7EB"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-lg": "3rem",
+                    "gutter": "2rem",
+                    "section-padding": "8rem",
+                    "stack-sm": "0.5rem",
+                    "stack-md": "1.5rem",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "headline-md": ["Hanken Grotesk"],
+                    "headline-xl": ["Hanken Grotesk"],
+                    "body-lg": ["Inter"],
+                    "display-lg": ["Hanken Grotesk"],
+                    "label-sm": ["Inter"],
+                    "display-lg-mobile": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .hero-gradient {
+            background: linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(27,27,29,0.8) 100%);
+        }
+        .card-hover:hover .accent-line {
+            width: 100%;
+        }
+        .accent-line {
+            width: 0%;
+            transition: width 0.4s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-container/80 backdrop-blur-md border-b border-outline-variant/30">
+<div class="max-w-container-max mx-auto px-gutter flex justify-between items-center h-20">
+<a class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed" href="#">CodeKap</a>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all" href="#">Services</a>
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all" href="#">Case Studies</a>
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all" href="#">About</a>
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all" href="#">Pricing</a>
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-accent-gold border-b-2 border-accent-gold pb-1 transition-all" href="#">Process</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-3 rounded text-label-sm font-label-sm uppercase tracking-wider transition-all duration-300 hover:opacity-80 active:scale-95">
+                Get Started
+            </button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section: Featured Article -->
+<section class="max-w-container-max mx-auto px-gutter pt-16 pb-section-padding">
+<div class="relative w-full h-[600px] rounded-xl overflow-hidden group cursor-pointer shadow-2xl">
+<div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105" data-alt="A clean, high-end corporate office setting with floor-to-ceiling windows showing a futuristic city skyline. The interior is minimal, featuring white marble surfaces, sleek charcoal grey furniture, and warm gold lighting accents. A floating digital holographic interface displaying complex code and data analytics is positioned in the foreground, glowing subtly against the serene morning light. The overall mood is institutional yet technologically advanced, reflecting CodeKap's premium branding." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBm5pRenHqTe8qT5ihDEBB-eZtD9AvDW8fEiqlNxwMV9m5JQn9rrRB0rCCc8ZUftd1V4ABHcAZdLDJPB5aq7K8yaYNt7gGH07LoDsYPnkxlEYqxJd47LKDUM3l9z1vxZ-tNGiilnBWrncaEeW0IkS7vQHTuOqaJV8eTsyeCajERhzxIQXb6k6LppezV-hYKvmWc8oF-glSJ6pkuMUbG9HojIxqixAVVFAwzG4Og686pCL0s3T4N6CB55tiqy17_n2XOVbekb-GLcCAr')">
+</div>
+<div class="absolute inset-0 hero-gradient"></div>
+<div class="absolute bottom-0 left-0 p-12 w-full md:w-3/4 lg:w-2/3">
+<span class="inline-block bg-accent-gold text-white text-label-sm px-3 py-1 mb-6 rounded-sm uppercase tracking-widest font-semibold">Featured Analysis</span>
+<h1 class="text-white font-headline-xl text-headline-xl mb-6 leading-tight">Bridging the Gap: How Enterprise Agility Defines Post-Modern Scalability</h1>
+<div class="flex items-center gap-6 text-white/80 text-body-md">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-accent-gold-light">person</span>
+<span>Julian Vance, Chief Architect</span>
+</div>
+<div class="flex items-center gap-2 border-l border-white/20 pl-6">
+<span class="material-symbols-outlined text-accent-gold-light">schedule</span>
+<span>12 Min Read</span>
+</div>
+<div class="hidden md:flex items-center gap-2 border-l border-white/20 pl-6">
+<span class="material-symbols-outlined text-accent-gold-light">calendar_today</span>
+<span>Oct 24, 2024</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Category Feed -->
+<section class="bg-surface-container-low py-12">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex flex-wrap items-center justify-between gap-6">
+<h2 class="font-headline-md text-headline-md text-primary">Browse by Intelligence</h2>
+<div class="flex flex-wrap gap-3">
+<button class="px-6 py-2 rounded-full border border-primary bg-primary text-white text-label-sm font-semibold">All Insights</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant hover:border-accent-gold hover:text-accent-gold transition-colors text-label-sm font-semibold">Technology</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant hover:border-accent-gold hover:text-accent-gold transition-colors text-label-sm font-semibold">Marketing</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant hover:border-accent-gold hover:text-accent-gold transition-colors text-label-sm font-semibold">AI &amp; Automation</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant hover:border-accent-gold hover:text-accent-gold transition-colors text-label-sm font-semibold">Business Growth</button>
+<button class="px-6 py-2 rounded-full border border-outline-variant text-on-surface-variant hover:border-accent-gold hover:text-accent-gold transition-colors text-label-sm font-semibold">Web Development</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Article Grid -->
+<section class="max-w-container-max mx-auto px-gutter py-section-padding">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-16">
+<!-- Card 1 -->
+<article class="group card-hover flex flex-col cursor-pointer">
+<div class="h-1 bg-accent-gold accent-line mb-6"></div>
+<div class="relative overflow-hidden aspect-video rounded-lg mb-8">
+<img class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105" data-alt="A minimalist overhead view of a premium black smartphone and a sleek laptop on a textured off-white desk. Surrounding the devices are subtle elements like a gold fountain pen and a glass of water. Soft, diffused natural light from a window creates gentle shadows, highlighting the clean, modern textures. The scene represents executive productivity and the intersection of technology and minimalist design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRG7fqIFMHpiLR8nAicMxMsd1GfR2bKIKzkJJ0KL2Hmh4QBfcpExfFpLuJiwgrCDKqZ8J9a4c2PtFLsjnB53YaTPsWkRYWN2TiPfowdQBUfwaPv6BTGMVEcAMxt3SM_xdqs5FjuVLxcoUoPDxnWY51SdoxOC9i5HbmycYLwl2KJ13qoU63MvT6dhhLA2Uby3vcdNnlCbqnE4juno3RbSvzHLmGwK9AlebQMvSBJxE3Bw4pd2oE3Uthk2RW5Rr6dO6ercvxReJMqv9R"/>
+</div>
+<div class="flex items-center gap-4 mb-4">
+<span class="text-accent-gold font-semibold text-label-sm uppercase">AI &amp; Automation</span>
+<span class="text-on-surface-variant text-label-sm">• 8 Min Read</span>
+</div>
+<h3 class="font-headline-md text-2xl mb-4 group-hover:text-accent-gold transition-colors">The Neural Shift: Why Static SaaS is Dying in the Generative Era</h3>
+<p class="text-on-surface-variant text-body-md line-clamp-3 mb-6">Explore the transition from rigid software architectures to fluid, AI-integrated ecosystems that adapt to user behavior in real-time...</p>
+<div class="mt-auto flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close up portrait of a professional woman in her late 30s with short, styled hair. She is wearing a high-neck white blouse and minimalist gold earrings. The background is a soft-focus office environment with warm lighting. Her expression is confident and intelligent, reflecting an executive persona in a high-growth tech environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZosRX0KWZs4OXLo7E6fx5gr27Chun9Rh_2sxMIFjpaJfV8ARH_0g0CaCP94XEEbekFjM0_2squ6cVxK00GYt7jzIf6NG0BMr_smyNQbyxF6Sj6gbNr4LYnezSWi5lyn8WFm0-MYxneElvx33F2xnI_4vs0Ku8DDDwaXpQ_cCSSL3qT1mygScABkLujHt-SIIrEv1LhdIwPwbnUbdFa9wLQbzdqtaPPHZUMKGsbhHw2EKwY3v5pTPWjPL43CktM2GsbT3KPflWApnO"/>
+</div>
+<div>
+<p class="text-sm font-bold">Elena Rossi</p>
+<p class="text-xs text-on-surface-variant">Director of AI</p>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="group card-hover flex flex-col cursor-pointer">
+<div class="h-1 bg-accent-gold accent-line mb-6"></div>
+<div class="relative overflow-hidden aspect-video rounded-lg mb-8">
+<img class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105" data-alt="A conceptual 3D render of interconnected gold and black crystalline nodes floating in a white void. The nodes are linked by fine, glowing blue lines, symbolizing a secure and complex data network. High-key lighting emphasizes the purity of the white background and the premium metallic finish of the gold nodes. The image communicates themes of cybersecurity, connectivity, and structural integrity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZJMvjaOpQQ17JfDS8d-eDdpEr6XpKVuoyAyDsZR5gqHQIEZ_0aYXlRZRe8CN_d-u9z01ypKdbzLctKeyeO-Ik-fZsnUkHvts2JmEKYhrPEh7ISV-YIAfYbRm2KLasxmzNZ8WMZj0Bn-BFewTgLkQVXNRrHvUzPUoPT_Hoj5UK23fQC92sxsgRxz149esauCv8XRy5gF07v3aQPwLXfE6JHFXyMO0mG9G1HWZpKU7c5eyBgwPy8H0csgxiiKSWODjsoDxAM9gc26hy"/>
+</div>
+<div class="flex items-center gap-4 mb-4">
+<span class="text-accent-gold font-semibold text-label-sm uppercase">Cybersecurity</span>
+<span class="text-on-surface-variant text-label-sm">• 15 Min Read</span>
+</div>
+<h3 class="font-headline-md text-2xl mb-4 group-hover:text-accent-gold transition-colors">Zero-Trust Architectures: A Blueprint for the Decentralized Enterprise</h3>
+<p class="text-on-surface-variant text-body-md line-clamp-3 mb-6">Security is no longer a perimeter game. Discover how CodeKap implements zero-trust protocols for Fortune 500 partners globally...</p>
+<div class="mt-auto flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a male executive in his 40s with a sharp, tailored black suit and a subtle grey silk tie. He has a focused, professional look with neatly groomed dark hair and a clean-shaven face. The lighting is dramatic and controlled, typical of a high-end business publication, against a dark grey background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFqO1MlLm1VlfTSkgtbWn-mHAEzCCu3AAQCBhs38Vxn2ZafuOgYO1LPPOeN_eXxdm8ZpZ1-MAmNLkEh42Cmg4leJMheUWowgL3PbKKENcV6EUYx5b6CW8d6YCqMvLSOHNqAK2TAXLfKmfP_1PFXKtVpXnn7kNtG6N0aFO6725OubxKtDshC1NC720cBg-a3d7kAmRfG2HmDb4Wuk8Pb_EGTCEnj6-9bsVXPtEjISpWr_DwHgK-0GQSB9ueh38ZGz0jIhfNHLUUbTsh"/>
+</div>
+<div>
+<p class="text-sm font-bold">Marcus Thorne</p>
+<p class="text-xs text-on-surface-variant">Security Lead</p>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="group card-hover flex flex-col cursor-pointer">
+<div class="h-1 bg-accent-gold accent-line mb-6"></div>
+<div class="relative overflow-hidden aspect-video rounded-lg mb-8">
+<img class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105" data-alt="A wide-angle interior shot of a modern, minimalist lecture hall with sleek tiered seating. The room is mostly empty, bathed in soft, cool-toned lighting from recessed ceiling panels. At the front, a large digital screen glows with a high-resolution dashboard showing business growth metrics and market trends. The overall aesthetic is one of academic rigor and corporate sophistication." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD7eoIEax2TvDRVLFx_vlveT4n-m-K3NwUEimJnYnvss_YbUuKW2PWC4fh6WiMysJJ7A_N8fTVSS9GyygFnkMfzCv072_v-9wSLJqqaT6PBSRcYASL8yBZs4yQW-fkMrag4ex0BzTrCyFJ_78jVX7lwEJkFZi20DBUdVUwHJhwW79O1eh-R_Kb_BbUEArbTZH1CaKd5-7_u-vChm0-r4GIPjKNi88Sr3EXOaPUVxe5E1M8uSie0ZzY14Ba0uIQAfeCoSexxFAQwbJe6"/>
+</div>
+<div class="flex items-center gap-4 mb-4">
+<span class="text-accent-gold font-semibold text-label-sm uppercase">Business Growth</span>
+<span class="text-on-surface-variant text-label-sm">• 10 Min Read</span>
+</div>
+<h3 class="font-headline-md text-2xl mb-4 group-hover:text-accent-gold transition-colors">Scaling Beyond $100M: The Cultural Pivot Every Founder Ignores</h3>
+<p class="text-on-surface-variant text-body-md line-clamp-3 mb-6">Scaling is not just a technical challenge—it is a human one. We deconstruct the organizational friction that kills growth at the Series C stage...</p>
+<div class="mt-auto flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of an energetic woman in her early 30s with a friendly yet professional smile. She wears a structured beige blazer over a simple white tee, exuding a creative startup leadership vibe. The background is a bright, airy office with blurred green plants, suggesting a vibrant and growth-oriented workspace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5a-grpmc7UQhfYA1kGo9981KCxu6uTn4yA4pTfHF9LRIR2P4PsA5rS8REghq2C8UvVW7clY6M8afk-I75qRKDSS7SQCMaa9Xe9nBlGiskN5J7BXH9kW0QrUDhG1JNwwpnIy94lxc79Cj1TC3NJFNtxxmQlugc_cvWyHUt3FqzM50dFCCm3IJhNXJMiKg4AVjuxEKOvAyRUhejnQEqq6olpt0M0LnHPdTB-afQDuonTB5OaDevyFKJfR5_Vfz5KdtvX9UrlHYEQHqT"/>
+</div>
+<div>
+<p class="text-sm font-bold">Sarah Jenkins</p>
+<p class="text-xs text-on-surface-variant">Growth Strategist</p>
+</div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="group card-hover flex flex-col cursor-pointer">
+<div class="h-1 bg-accent-gold accent-line mb-6"></div>
+<div class="relative overflow-hidden aspect-video rounded-lg mb-8">
+<img class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105" data-alt="A high-contrast macro photograph of complex circuitry on a high-grade server motherboard. The metal traces are illuminated by a sharp, cool blue light, while the components themselves are deep black and matte. The depth of field is shallow, drawing focus to the intricate precision of the hardware engineering. The mood is highly technical and precise." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqN-yrvJjc2qXIxUxwbHRFAG7P1re3h54K4-8kR8QMpWhpykBILkDOpbT8Ll1j5qch1yvV4KTEqSBgShb53bp0y6vD17kURBOSIQ_DIMfuh-Fb0Jx1X_rDGSB_-GOIJmBRfwNgBoIVNdyLd0lhcjqHCSooTHJ7Lnveaq6ZVDxY3nYuv4UhvB_bx76vB2a3q22CuHu9PLH1ZNRLF6qFlTrRs2SA_Cw5FXXciCWifGX13WpIAfsymRn3tywmrTnGTl5ljGCLRYQLv8Ie"/>
+</div>
+<div class="flex items-center gap-4 mb-4">
+<span class="text-accent-gold font-semibold text-label-sm uppercase">Web Development</span>
+<span class="text-on-surface-variant text-label-sm">• 6 Min Read</span>
+</div>
+<h3 class="font-headline-md text-2xl mb-4 group-hover:text-accent-gold transition-colors">Rust vs. Go: Selecting the Backbone for High-Frequency FinTech</h3>
+<p class="text-on-surface-variant text-body-md line-clamp-3 mb-6">Performance benchmarks and maintenance trade-offs when building the next generation of financial infrastructure...</p>
+<div class="mt-auto flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A candid profile shot of a man with glasses intently looking at a computer screen, though the screen is not visible. He has a thoughtful expression, and he is wearing a simple black turtleneck. The lighting is soft and focused on his face, creating an atmosphere of deep intellectual concentration." src="https://lh3.googleusercontent.com/aida-public/AB6AXuApfDPVcfNj9JAEE1AHyWYfhljOHS4kmSvP0Q3VxXZLbBCnmfQhxNz7hieMV0Q8V41SKq39knAMH1Vqjy-EOsqZawfFraWKLai3j6nS5ZbJml2YVvAHh0owz0R0Gyx5WlzedsGgCVvsOxLtymCHZr0i6KWLvnZXTknxc5IWr_LxidEtqCBb2tESsFU7wMnIA5Gm2ck70ZZNb5XZxOvWC6la5oUfI1I-IINGcshSp05rvAp5UgthNNLaIOIMEkcz_5MSc3vqj4ni5DiO"/>
+</div>
+<div>
+<p class="text-sm font-bold">David Chen</p>
+<p class="text-xs text-on-surface-variant">Senior Engineer</p>
+</div>
+</div>
+</article>
+<!-- Card 5 -->
+<article class="group card-hover flex flex-col cursor-pointer">
+<div class="h-1 bg-accent-gold accent-line mb-6"></div>
+<div class="relative overflow-hidden aspect-video rounded-lg mb-8">
+<img class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105" data-alt="A clean, abstract image of white textured papers overlapping in a geometric pattern. Between the layers, thin strips of gold leaf are visible, catching the light. The overall effect is minimalist and sophisticated, representing layers of strategy and refined brand identity. The lighting is bright and airy, typical of a luxury lifestyle brand's aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD014VBSyw_nno9OE0uANcrbw0StlharvP0kyOTAOVqF6loXZCeZvjn-gYz1aRcxv_56n9h19SkuXXCb313p8dkcYyVSW7_IL7Jc7o4_BivRqZ2IiMnFRAMPY-77a2kCIQhx-FC4Qp0jfTIRa1cozz4B9YCyph0xQfNo3x6X2mH1L_IUdorlnfxD7a3kepS5fnCcGUpfaeR24tsoaK-JLl1okbUuSdmAzxriEntXegm8qw2bNySEtY4sfLNt7fqXBQq-hZwYL24VYsS"/>
+</div>
+<div class="flex items-center gap-4 mb-4">
+<span class="text-accent-gold font-semibold text-label-sm uppercase">Marketing</span>
+<span class="text-on-surface-variant text-label-sm">• 9 Min Read</span>
+</div>
+<h3 class="font-headline-md text-2xl mb-4 group-hover:text-accent-gold transition-colors">Quiet Luxury in SaaS: Why Less is More in Enterprise Sales</h3>
+<p class="text-on-surface-variant text-body-md line-clamp-3 mb-6">How a minimalist visual identity and a direct-to-outcome messaging strategy is winning the high-intent market...</p>
+<div class="mt-auto flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a sophisticated woman in her 50s with elegant grey-streaked hair, wearing a structured charcoal blazer. She has a warm, experienced smile and exudes authority and wisdom. The background is a soft-focus library or office setting with warm wood tones, suggesting a lifetime of professional achievement." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBSCtKgivwl6K0S2OGV_EEX5U2SAraEbq8Q0Ryse8uRgl40XoMdRIT6IuTKBwiFMPWC_eGjy-2Qa6qRSMigPdO_Xl3wTFVEuLQwuZAXYiQWqx_oLpmwMjkznDyD8_AlKiH20XXWxZ4d_FT2xy60eCLwfTYkYkWwrTZwCkPC7ilTyF_8uFGtbq_V3vsRumCtfGbdSsNcWzaCHzt_XxmmdoafH3MK8fKyLl_2QzBLNR5m8X9PMhH2JkuWB0EaVYDLMOYCwNjVw8IvK1uJ"/>
+</div>
+<div>
+<p class="text-sm font-bold">Beatrice Wu</p>
+<p class="text-xs text-on-surface-variant">Head of Brand</p>
+</div>
+</div>
+</article>
+<!-- Card 6 -->
+<article class="group card-hover flex flex-col cursor-pointer">
+<div class="h-1 bg-accent-gold accent-line mb-6"></div>
+<div class="relative overflow-hidden aspect-video rounded-lg mb-8">
+<img class="object-cover w-full h-full transition-transform duration-500 group-hover:scale-105" data-alt="A minimalist digital illustration of a stylized globe composed of shimmering gold particles floating in a pristine white space. Above the globe, several small, sleek satellite icons orbit. The design is extremely clean and high-contrast, using only white, black, and metallic gold. It communicates global reach, advanced technology, and premium services." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8H-5uGrhafkGwuL7TgxhXnIJRlzb3l7McDVewMt4fUXdkVvIYgukGR9-wettlfAqmDxhzyGZ0uQI4idEw6BlsVYe6YgWFpts2U6YIEDUXMUALKP0DkC3iekDxLf9b1p9E5zUjQeE10fbgpSTA7Ama7VE9CngweCjXQX9tT6TuAvH_TlFNA8ohSJR3EJ6T86gkGxnKBGOoQoUhvZOZ_xQUzsD8RH-CBB4AEGrHIpvuusHNh9rgNrDhHGwCHEqR57VMzWD5pSYyHmSL"/>
+</div>
+<div class="flex items-center gap-4 mb-4">
+<span class="text-accent-gold font-semibold text-label-sm uppercase">Technology</span>
+<span class="text-on-surface-variant text-label-sm">• 11 Min Read</span>
+</div>
+<h3 class="font-headline-md text-2xl mb-4 group-hover:text-accent-gold transition-colors">The Edge Computing Frontier: Bringing Latency to Zero</h3>
+<p class="text-on-surface-variant text-body-md line-clamp-3 mb-6">A deep dive into local node processing and why the future of the cloud isn't in a centralized data center...</p>
+<div class="mt-auto flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high border border-outline-variant overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close up portrait of a young, innovative male tech leader with a short beard and a neutral, focused expression. He is wearing a dark grey hoodie, suggesting a modern, agile startup leader role. The lighting is cool and clean, with a simple light grey studio background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDE7LmFta9bmhNA8FRSe3snJxMIjv3Pli7t5ojsENWszNb0MxPga0RoSU-qorywWVuWA_FHSqy5ufB4cbNExGPtC8inSn5BhayU4isrk-AL6_c_R58eG3TRGfSyGAED_OW-UCV2mcToXUKowp1ivvR9d-qZiWCQMC1OpisG1kqPBxBM210y0RjIOs1E-RvZfofmYNrv_GU1koFP9oHYxxBhoB2xIDJY5elaD3-WsMObHAROdo0nUuRlY8rbppxGY5YVToh6ifweDPg-"/>
+</div>
+<div>
+<p class="text-sm font-bold">Arjun Mehta</p>
+<p class="text-xs text-on-surface-variant">Infrastructure VP</p>
+</div>
+</div>
+</article>
+</div>
+<!-- Pagination -->
+<div class="mt-20 flex justify-center items-center gap-4">
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary hover:text-white transition-all group">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center font-bold">1</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container transition-all">2</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container transition-all">3</button>
+<span class="px-2">...</span>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container transition-all">12</button>
+<button class="w-12 h-12 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</section>
+<!-- Newsletter Signup Section -->
+<section class="max-w-container-max mx-auto px-gutter mb-section-padding">
+<div class="bg-primary-container p-12 md:p-20 rounded-2xl flex flex-col md:flex-row items-center justify-between gap-12 relative overflow-hidden">
+<!-- Abstract Background SVG element (Decorative) -->
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-10 pointer-events-none transform translate-x-1/4">
+<svg class="w-full h-full text-accent-gold" fill="none" viewbox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+<circle cx="250" cy="250" r="200" stroke="currentColor" stroke-dasharray="10 10" stroke-width="1"></circle>
+<circle cx="250" cy="250" r="150" stroke="currentColor" stroke-width="1"></circle>
+<circle cx="250" cy="250" r="100" stroke="currentColor" stroke-dasharray="5 5" stroke-width="1"></circle>
+</svg>
+</div>
+<div class="relative z-10 md:w-1/2">
+<h2 class="font-headline-xl text-4xl text-white mb-6">The Intelligence Brief</h2>
+<p class="text-on-primary-container text-body-lg mb-0">Join 15,000+ technology leaders receiving our weekly analysis on enterprise growth, engineering trends, and the future of SaaS. No noise, just precision intelligence.</p>
+</div>
+<div class="relative z-10 md:w-1/3 w-full">
+<form class="flex flex-col gap-4">
+<input class="bg-white/5 border border-white/20 rounded-lg p-4 text-white placeholder-white/40 focus:ring-2 focus:ring-accent-gold outline-none transition-all" placeholder="professional@company.com" type="email"/>
+<button class="bg-accent-gold hover:bg-accent-gold-light text-primary font-bold text-label-sm uppercase tracking-wider py-4 rounded-lg transition-all active:scale-95 shadow-lg" type="submit">
+                            Subscribe Now
+                        </button>
+<p class="text-xs text-white/40 text-center">By subscribing, you agree to our Privacy Policy. One click unsubscribe always available.</p>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant py-section-padding">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-stack-lg">
+<!-- Brand Column -->
+<div class="flex flex-col gap-6">
+<span class="text-headline-md font-headline-md text-primary">CodeKap</span>
+<p class="text-on-surface-variant text-body-md pr-4">Pioneering the next generation of enterprise software with creative agility and institutional reliability.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-sm">link</span></a>
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-sm">public</span></a>
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined text-sm">share</span></a>
+</div>
+</div>
+<!-- Links 1 -->
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-primary uppercase text-label-sm tracking-widest mb-2">Company</h4>
+<a class="text-on-surface-variant hover:text-accent-gold hover:translate-x-1 transition-transform duration-200" href="#">About Us</a>
+<a class="text-on-surface-variant hover:text-accent-gold hover:translate-x-1 transition-transform duration-200" href="#">Careers</a>
+<a class="text-on-surface-variant hover:text-accent-gold hover:translate-x-1 transition-transform duration-200" href="#">Case Studies</a>
+<a class="text-on-surface-variant hover:text-accent-gold hover:translate-x-1 transition-transform duration-200" href="#">Contact</a>
+</div>
+<!-- Links 2 -->
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-primary uppercase text-label-sm tracking-widest mb-2">Legal</h4>
+<a class="text-on-surface-variant hover:text-accent-gold hover:translate-x-1 transition-transform duration-200" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-accent-gold hover:translate-x-1 transition-transform duration-200" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-accent-gold hover:translate-x-1 transition-transform duration-200" href="#">Cookie Policy</a>
+<p class="text-on-surface-variant text-body-md mt-4 opacity-60">CodeKap Enterprise Solutions Pvt Ltd</p>
+</div>
+<!-- Contact/Address -->
+<div class="flex flex-col gap-4">
+<h4 class="font-bold text-primary uppercase text-label-sm tracking-widest mb-2">Connect</h4>
+<p class="text-on-surface-variant">Level 42, International Tower 1</p>
+<p class="text-on-surface-variant">Financial District, New York, NY</p>
+<p class="text-primary font-bold mt-2 underline cursor-pointer">solutions@codekap.tech</p>
+<p class="text-primary font-bold underline cursor-pointer">+1 (800) CODEKAP</p>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-gutter mt-16 pt-8 border-t border-outline-variant/30 text-on-surface-variant text-body-md flex flex-col md:flex-row justify-between items-center gap-4">
+<p>© 2024 CodeKap Technologies. All rights reserved. CIN: U72900DL2024PTC123456</p>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-success-emerald animate-pulse"></span>
+<span>System Status: Fully Operational</span>
+</div>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for navbar transparency shift
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+
+        // Hover animation for cards using vanilla JS for a 'premium' feel
+        const articles = document.querySelectorAll('article');
+        articles.forEach(article => {
+            article.addEventListener('mouseenter', () => {
+                article.style.transform = 'translateY(-4px)';
+                article.style.transition = 'transform 0.3s cubic-bezier(0.4, 0, 0.2, 1)';
+            });
+            article.addEventListener('mouseleave', () => {
+                article.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body></html>

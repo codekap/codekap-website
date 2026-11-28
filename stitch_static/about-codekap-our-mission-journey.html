@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About CodeKap | Professional Software Solutions</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&amp;family=Hanken+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed": "#f9debf",
+                    "primary-fixed": "#dce2f7",
+                    "on-tertiary-container": "#968065",
+                    "on-primary-fixed": "#141b2b",
+                    "tertiary": "#000000",
+                    "error": "#ba1a1a",
+                    "accent-gold-light": "#E6C76A",
+                    "surface-container-low": "#f6f3f4",
+                    "on-surface-variant": "#45464c",
+                    "on-surface": "#1b1b1d",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#dcd9db",
+                    "on-secondary-container": "#626567",
+                    "on-primary-container": "#7d8497",
+                    "on-tertiary-fixed-variant": "#55442d",
+                    "primary-fixed-dim": "#c0c6db",
+                    "inverse-on-surface": "#f3f0f1",
+                    "surface-variant": "#e5e2e3",
+                    "tertiary-container": "#261906",
+                    "primary": "#000000",
+                    "outline-variant": "#c6c6cd",
+                    "tertiary-fixed-dim": "#dcc2a4",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#e5e2e3",
+                    "outline": "#76777d",
+                    "accent-gold": "#D4AF37",
+                    "surface-bright": "#fcf8fa",
+                    "background": "#fcf8fa",
+                    "success-emerald": "#10B981",
+                    "secondary-fixed": "#e0e3e5",
+                    "surface-container-high": "#eae7e9",
+                    "primary-container": "#141b2b",
+                    "on-secondary-fixed-variant": "#444749",
+                    "surface-tint": "#575e70",
+                    "surface": "#fcf8fa",
+                    "on-secondary": "#ffffff",
+                    "inverse-surface": "#303031",
+                    "on-primary-fixed-variant": "#404758",
+                    "surface-container": "#f0edee",
+                    "inverse-primary": "#c0c6db",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed": "#191c1e",
+                    "on-tertiary-fixed": "#261906",
+                    "on-tertiary": "#ffffff",
+                    "text-muted": "#4B5563",
+                    "on-error-container": "#93000a",
+                    "on-background": "#1b1b1d",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#c4c7c9",
+                    "secondary": "#5c5f61",
+                    "secondary-container": "#e0e3e5",
+                    "border-subtle": "#E5E7EB"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-lg": "3rem",
+                    "gutter": "2rem",
+                    "section-padding": "8rem",
+                    "stack-sm": "0.5rem",
+                    "stack-md": "1.5rem",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "headline-md": ["Hanken Grotesk"],
+                    "headline-xl": ["Hanken Grotesk"],
+                    "body-lg": ["Inter"],
+                    "display-lg": ["Hanken Grotesk"],
+                    "label-sm": ["Inter"],
+                    "display-lg-mobile": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .gold-border-top {
+            border-top: 2px solid #D4AF37;
+        }
+        .mask-k-logo {
+            -webkit-mask-image: url('https://image-resource.com/codekap-logo-mask');
+            mask-image: url('https://image-resource.com/codekap-logo-mask');
+            mask-size: contain;
+            mask-repeat: no-repeat;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-accent-gold selection:text-white overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-container/80 backdrop-blur-md border-b border-outline-variant/30">
+<div class="max-w-container-max mx-auto px-gutter flex justify-between items-center h-20">
+<a class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed transition-all duration-300 hover:opacity-80" href="#">CodeKap</a>
+<div class="hidden md:flex items-center space-x-10">
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all duration-300" href="#">Services</a>
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all duration-300" href="#">Case Studies</a>
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-accent-gold border-b-2 border-accent-gold pb-1 transition-all duration-300" href="#">About</a>
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all duration-300" href="#">Pricing</a>
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all duration-300" href="#">Process</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-primary text-white px-8 py-3 font-label-sm uppercase tracking-wider transition-all duration-300 hover:opacity-90 active:scale-95">Get Started</button>
+</div>
+</div>
+</nav>
+<!-- Hero Section: Our Story & Mission -->
+<header class="relative pt-40 pb-20 md:pt-60 md:pb-32 overflow-hidden bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 lg:grid-cols-2 gap-stack-lg items-center relative z-10">
+<div>
+<span class="inline-block py-1 px-4 mb-6 rounded-full bg-secondary-container text-secondary text-label-sm font-label-sm uppercase tracking-widest">About Our Legacy</span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-8 leading-tight">Our Story &amp; <span class="text-accent-gold">Mission</span></h1>
+<p class="text-body-lg text-on-surface-variant mb-12 max-w-xl">CodeKap began with a singular vision: to empower enterprises through technological excellence. We transform complex challenges into elegant, scalable software solutions that drive global impact.</p>
+<div class="flex flex-wrap gap-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-accent-gold" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="text-label-sm font-label-sm uppercase">ISO 27001 Certified</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-accent-gold" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+<span class="text-label-sm font-label-sm uppercase">Startup India Member</span>
+</div>
+</div>
+</div>
+<div class="relative group">
+<div class="absolute inset-0 bg-accent-gold/10 -rotate-3 scale-105 rounded-xl transition-transform group-hover:rotate-0 duration-500"></div>
+<div class="relative bg-white p-4 rounded-xl shadow-2xl border border-outline-variant/30">
+<img class="w-full aspect-[4/3] object-cover rounded-lg" data-alt="A high-end, minimalist architectural shot of a modern glass-walled corporate office interior during sunset. The lighting is warm and golden, reflecting off polished surfaces. In the foreground, a sleek obsidian desk holds a high-performance workstation. The overall aesthetic is professional, luxurious, and technologically advanced, dominated by white and deep gray tones with gold-tinted sunlight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuARa1ob6VXqp2xLyGE4xm4psWWt7vWZFolOJfxqeXlMDbuxvkPVMcxGHNQSzcJLtSedb79RDKEfXCyvEoS-whDZNSz-gCmynbnE_9si0DUEJLwG9xZE2NXbdu1DN08CHUYvoVWuoZeBwkXls6Ld1rpsI5OmG_hgBKC6inyjvRg3guFtVvJXYY_WgQN5lYqJwpNHHMIMdOYsBniRoMADb3gcMuIKAb8Ah5T1I3buYhZSE-EJfjKnZTQibw9E5IE_coc_45MQFVo9C1QQ"/>
+</div>
+</div>
+</div>
+
+</header>
+<!-- Company Overview -->
+<section class="py-section-padding bg-surface">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-16 items-start">
+<div class="lg:col-span-1">
+<h2 class="font-headline-xl text-headline-xl text-primary mb-6">Corporate Excellence</h2>
+<p class="text-body-md text-on-surface-variant mb-8">CodeKap Enterprise Solutions Pvt Ltd operates as a beacon of reliability in the tech landscape. Our institutional structure ensures the longevity and security your enterprise demands.</p>
+<div class="space-y-4">
+<div class="p-6 bg-surface-container-lowest border border-outline-variant/50 rounded-lg">
+<h4 class="text-label-sm font-label-sm uppercase text-accent-gold mb-1">Entity Name</h4>
+<p class="font-headline-md text-primary">CodeKap Enterprise Solutions Pvt Ltd</p>
+</div>
+<div class="p-6 bg-surface-container-lowest border border-outline-variant/50 rounded-lg">
+<h4 class="text-label-sm font-label-sm uppercase text-accent-gold mb-1">Corporate ID (CIN)</h4>
+<p class="font-headline-md text-primary tracking-tighter">U72900DL2024PTC123456</p>
+</div>
+</div>
+</div>
+<div class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="group p-10 bg-white border border-outline-variant/50 rounded-xl hover:shadow-xl transition-all duration-500 gold-border-top">
+<span class="material-symbols-outlined text-4xl text-accent-gold mb-6">assured_workload</span>
+<h3 class="font-headline-md text-primary mb-4">Enterprise Trust</h3>
+<p class="text-body-md text-on-surface-variant">We provide the legal and operational framework necessary for large-scale corporate partnerships and international compliance.</p>
+</div>
+<div class="group p-10 bg-white border border-outline-variant/50 rounded-xl hover:shadow-xl transition-all duration-500 gold-border-top">
+<span class="material-symbols-outlined text-4xl text-accent-gold mb-6">shield</span>
+<h3 class="font-headline-md text-primary mb-4">Data Security</h3>
+<p class="text-body-md text-on-surface-variant">Your intellectual property is protected by rigorous legal safeguards and world-class cybersecurity protocols.</p>
+</div>
+<div class="group p-10 bg-white border border-outline-variant/50 rounded-xl hover:shadow-xl transition-all duration-500 gold-border-top">
+<span class="material-symbols-outlined text-4xl text-accent-gold mb-6">account_balance</span>
+<h3 class="font-headline-md text-primary mb-4">Fiscal Transparency</h3>
+<p class="text-body-md text-on-surface-variant">Audited financials and transparent reporting cycles maintain the highest standards of corporate governance.</p>
+</div>
+<div class="group p-10 bg-white border border-outline-variant/50 rounded-xl hover:shadow-xl transition-all duration-500 gold-border-top">
+<span class="material-symbols-outlined text-4xl text-accent-gold mb-6">handshake</span>
+<h3 class="font-headline-md text-primary mb-4">Scaleable Growth</h3>
+<p class="text-body-md text-on-surface-variant">Our structure is built for rapid deployment and resource scaling across global time zones and jurisdictions.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission & Vision -->
+<section class="py-section-padding bg-primary text-white relative overflow-hidden">
+<div class="max-w-container-max mx-auto px-gutter relative z-10 text-center">
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-16">Your Vision. <span class="text-accent-gold">Our Code.</span></h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-4xl mx-auto">
+<div class="text-left p-12 bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl">
+<h3 class="font-headline-md text-accent-gold mb-4 uppercase tracking-widest text-sm">Our Mission</h3>
+<p class="text-headline-md">To bridge the gap between human ambition and digital reality through uncompromising engineering and innovative design.</p>
+</div>
+<div class="text-left p-12 bg-white/5 backdrop-blur-lg border border-white/10 rounded-2xl">
+<h3 class="font-headline-md text-accent-gold mb-4 uppercase tracking-widest text-sm">Our Vision</h3>
+<p class="text-headline-md">To become the global standard for enterprise software excellence, fostering a world where technology is a seamless extension of business intent.</p>
+</div>
+</div>
+</div>
+<div class="absolute inset-0 opacity-10">
+<div class="absolute top-0 left-0 w-96 h-96 bg-accent-gold rounded-full blur-[120px] -translate-x-1/2 -translate-y-1/2"></div>
+<div class="absolute bottom-0 right-0 w-96 h-96 bg-accent-gold rounded-full blur-[120px] translate-x-1/2 translate-y-1/2"></div>
+</div>
+</section>
+<!-- Leadership -->
+<section class="py-section-padding bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="flex flex-col md:flex-row md:justify-between md:items-end mb-20">
+<div>
+<span class="text-accent-gold font-label-sm uppercase tracking-widest mb-4 block">Executive Team</span>
+<h2 class="font-headline-xl text-headline-xl text-primary">The Minds Behind CodeKap</h2>
+</div>
+<p class="text-on-surface-variant max-w-md mt-6 md:mt-0">Led by industry veterans committed to architectural integrity and strategic growth.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+<!-- Member 1 -->
+<div class="group">
+<div class="relative mb-6 overflow-hidden rounded-xl aspect-[4/5] bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A professional studio portrait of a male tech executive in a tailored charcoal suit against a minimal white background. He has a confident, visionary expression. The lighting is crisp and clean, reflecting a high-end corporate aesthetic. The image is minimalist and authoritative." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4W0GRqggQYgSgDvbQugokFgAHDdTxKy0QLxLfBG4XLsNy7fGmt-PFl03ZU-rzWHPG9IW0wgBPcnmdXwUoOFxwW305NR354HP8U_4ttNSRNaO2wMWo-U4Nulj2a1TYs3yiL9dLFOpB2jM87VeWWd4uPTNjMf0of1dL6JCTCyjyoPK2cyXHshfA7lp-gCT07gDcwNmAlHcqU0_ToBYvEqt7hrDToSMnyrOouVT7vevrfsFNQc1-T0VMbZX9UCQqMd5u2ml1Z1Pg2JXV"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+</div>
+<h4 class="font-headline-md text-primary">Siddharth Kapoor</h4>
+<p class="text-accent-gold font-label-sm uppercase tracking-wider mb-4">Founder &amp; CEO</p>
+<p class="text-on-surface-variant text-body-md">Visionary strategist with 15+ years experience in enterprise cloud architecture and digital transformation.</p>
+</div>
+<!-- Member 2 -->
+<div class="group">
+<div class="relative mb-6 overflow-hidden rounded-xl aspect-[4/5] bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A professional studio portrait of a female Chief Technology Officer with a sleek, modern professional look. She is wearing a minimal navy blazer against a soft gray backdrop. High-key lighting, professional and authoritative tone, matching the CodeKap 'Quiet Luxury' SaaS aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2f-WxdwPmNS1hHvw4okAP0GApggBrQW-_r6vw5jcj4I02ktyHZwtrrX3MwGsCNfIG-jrC-8-8iZ0JKSYmfX_DnMNlfAXG8LyFGUieYYZTUrvmowwZV6sVIyggFUArV3CgYwNBOMTD0TaSZNM2YP-ZB5ITgpFFHaEUneSPDhB2moK8CbQ2Jxb8iaEWBgQYJwLa4e-SpqDCp9Yj3UWarI0-vjwdpEWkIZGQxyDdjNsf0gxLjy-sbMGkOiwEGQxTq3r1v-RrdsQfuYda"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+</div>
+<h4 class="font-headline-md text-primary">Elena Rodriguez</h4>
+<p class="text-accent-gold font-label-sm uppercase tracking-wider mb-4">Chief Technology Officer</p>
+<p class="text-on-surface-variant text-body-md">Expert in distributed systems and AI integration, formerly leading engineering teams at top-tier Silicon Valley firms.</p>
+</div>
+<!-- Member 3 -->
+<div class="group">
+<div class="relative mb-6 overflow-hidden rounded-xl aspect-[4/5] bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A professional portrait of a male operations director in a light gray sweater, suggesting a mix of startup agility and corporate leadership. He is standing in a brightly lit, modern office environment with blurred glass partitions in the background. Calm, trustworthy expression, clean minimalist style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrWFBKZ_QJQzWcw9beuPFFHFULchBazaxOu2m7x7LWQOpvro2gCU0oSuEldE99t5DHDVWhkRL_1Ic7ts5JkFDQTNFg_QlLqwGOezuNLVmCguSa-S7InhH0ePxdL_qhQtuCRf2-_FUcZbCp9qh8VXR4DBZPliHtnK9T-MkMuPf0mYl_G5VPTgz-X5C88i1xWu-6gMsM4uSNXdfVr36nDnxQUsCfSQeY7D9GQ3v3sKh6LKIsRn0L7rDdOnigVJUOOG5iHcR1SM5JdXDf"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+</div>
+<h4 class="font-headline-md text-primary">Marcus Thorne</h4>
+<p class="text-accent-gold font-label-sm uppercase tracking-wider mb-4">Head of Operations</p>
+<p class="text-on-surface-variant text-body-md">Specializes in scaling organizational processes and ensuring delivery excellence across global client portfolios.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Values -->
+<section class="py-section-padding bg-surface">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+<div class="lg:col-span-1">
+<h2 class="font-headline-xl text-headline-xl text-primary mb-6">Our Core Values</h2>
+<p class="text-on-surface-variant">The pillars that define every line of code we write and every partnership we build.</p>
+</div>
+<div class="lg:col-span-3 grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="p-10 bg-white border border-outline-variant/30 rounded-xl relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-24 h-24 bg-accent-gold/5 -translate-y-1/2 translate-x-1/2 rounded-full group-hover:scale-150 transition-transform duration-700"></div>
+<span class="material-symbols-outlined text-4xl text-accent-gold mb-6">lightbulb</span>
+<h3 class="font-headline-md text-primary mb-4">Innovation</h3>
+<p class="text-body-md text-on-surface-variant">We don't just follow trends; we set them through R&amp;D and creative problem solving.</p>
+</div>
+<div class="p-10 bg-white border border-outline-variant/30 rounded-xl relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-24 h-24 bg-accent-gold/5 -translate-y-1/2 translate-x-1/2 rounded-full group-hover:scale-150 transition-transform duration-700"></div>
+<span class="material-symbols-outlined text-4xl text-accent-gold mb-6">verified_user</span>
+<h3 class="font-headline-md text-primary mb-4">Trust</h3>
+<p class="text-body-md text-on-surface-variant">Transparency is our default. We build relationships on integrity and clear communication.</p>
+</div>
+<div class="p-10 bg-white border border-outline-variant/30 rounded-xl relative overflow-hidden group">
+<div class="absolute top-0 right-0 w-24 h-24 bg-accent-gold/5 -translate-y-1/2 translate-x-1/2 rounded-full group-hover:scale-150 transition-transform duration-700"></div>
+<span class="material-symbols-outlined text-4xl text-accent-gold mb-6">precision_manufacturing</span>
+<h3 class="font-headline-md text-primary mb-4">Reliability</h3>
+<p class="text-body-md text-on-surface-variant">Zero-downtime engineering and robust support systems define our commitment to your success.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Growth Journey Timeline -->
+<section class="py-section-padding bg-surface-container-low overflow-hidden">
+<div class="max-w-container-max mx-auto px-gutter">
+<h2 class="font-headline-xl text-headline-xl text-primary text-center mb-20">Growth Journey</h2>
+<div class="relative">
+<!-- Timeline Line -->
+<div class="absolute top-1/2 left-0 w-full h-px bg-outline-variant/50 hidden md:block"></div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 relative z-10">
+<!-- Event 1 -->
+<div class="md:text-center">
+<div class="w-12 h-12 bg-primary text-accent-gold rounded-full flex items-center justify-center mx-auto mb-8 font-bold text-lg md:relative md:z-20">2021</div>
+<h4 class="font-headline-md text-primary mb-2">Foundation</h4>
+<p class="text-on-surface-variant text-body-md">CodeKap is established with a core team of five engineers in a boutique studio.</p>
+</div>
+<!-- Event 2 -->
+<div class="md:text-center">
+<div class="w-12 h-12 bg-white border-2 border-accent-gold text-accent-gold rounded-full flex items-center justify-center mx-auto mb-8 font-bold text-lg md:relative md:z-20">2022</div>
+<h4 class="font-headline-md text-primary mb-2">Expansion</h4>
+<p class="text-on-surface-variant text-body-md">Launched our Enterprise Mobility suite and expanded into the European market.</p>
+</div>
+<!-- Event 3 -->
+<div class="md:text-center">
+<div class="w-12 h-12 bg-white border-2 border-accent-gold text-accent-gold rounded-full flex items-center justify-center mx-auto mb-8 font-bold text-lg md:relative md:z-20">2023</div>
+<h4 class="font-headline-md text-primary mb-2">Pvt Ltd Transition</h4>
+<p class="text-on-surface-variant text-body-md">Incorporated as a Private Limited company to facilitate large-scale operations.</p>
+</div>
+<!-- Event 4 -->
+<div class="md:text-center">
+<div class="w-12 h-12 bg-accent-gold text-white rounded-full flex items-center justify-center mx-auto mb-8 font-bold text-lg md:relative md:z-20">2024</div>
+<h4 class="font-headline-md text-primary mb-2">Global Scale</h4>
+<p class="text-on-surface-variant text-body-md">Achieved ISO certification and opened our second innovation hub in London.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Certifications Showcase -->
+<section class="py-section-padding bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="text-center mb-20">
+<h2 class="font-headline-xl text-headline-xl text-primary mb-4">Credentials &amp; Certifications</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">We adhere to the most stringent international standards to ensure your peace of mind.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="p-8 border border-outline-variant/30 rounded-xl flex flex-col items-center text-center hover:bg-surface transition-colors">
+<div class="w-24 h-24 mb-6 flex items-center justify-center grayscale hover:grayscale-0 transition-all">
+<img class="max-w-full max-h-full" data-alt="Official Startup India logo in high resolution, showcasing the saffron and blue color scheme with modern typography on a clean white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4IQqtNUyX0I77f8EprOG9bf-_5BQDI1QmeW45EAdFlDzA-o1SZzcw6CfdixRvqJDbFrEKh5aMm2fe_cUhKW_cOmefDnET5TxX7WdZAMhIrcju8mAPgp3HNlv79eiJ_4P2jci4IHMUFN-bmJQ-FFxAnhaobtP3lbHBhwLmhTpuIZ81Yy5O58648Ln1wug7Au3Aio9R7R42bllf64Aqv0KkSVjUjYPSc3C3CQNOUQdFDp7DT-ERdIITJ0NOGzF5fIzwCZDHSlkmUCn_"/>
+</div>
+<h4 class="font-headline-md text-primary text-lg mb-2">Startup India</h4>
+<p class="text-body-md text-on-surface-variant text-sm">Recognized by DPIIT for excellence in technological innovation.</p>
+</div>
+<div class="p-8 border border-outline-variant/30 rounded-xl flex flex-col items-center text-center hover:bg-surface transition-colors">
+<div class="w-24 h-24 mb-6 flex items-center justify-center grayscale hover:grayscale-0 transition-all">
+<span class="material-symbols-outlined text-6xl text-primary">policy</span>
+</div>
+<h4 class="font-headline-md text-primary text-lg mb-2">ISO 27001:2022</h4>
+<p class="text-body-md text-on-surface-variant text-sm">International standard for information security management systems.</p>
+</div>
+<div class="p-8 border border-outline-variant/30 rounded-xl flex flex-col items-center text-center hover:bg-surface transition-colors">
+<div class="w-24 h-24 mb-6 flex items-center justify-center grayscale hover:grayscale-0 transition-all">
+<span class="material-symbols-outlined text-6xl text-primary">verified_user</span>
+</div>
+<h4 class="font-headline-md text-primary text-lg mb-2">SOC 2 Type II</h4>
+<p class="text-body-md text-on-surface-variant text-sm">Attestation for security, availability, and processing integrity.</p>
+</div>
+<div class="p-8 border border-outline-variant/30 rounded-xl flex flex-col items-center text-center hover:bg-surface transition-colors">
+<div class="w-24 h-24 mb-6 flex items-center justify-center grayscale hover:grayscale-0 transition-all">
+<span class="material-symbols-outlined text-6xl text-primary">gpp_good</span>
+</div>
+<h4 class="font-headline-md text-primary text-lg mb-2">GDPR Compliant</h4>
+<p class="text-body-md text-on-surface-variant text-sm">Committed to European data protection and privacy regulations.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-high border-t border-outline-variant py-section-padding">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-stack-lg">
+<div class="md:col-span-1">
+<h3 class="text-headline-md font-headline-md text-primary dark:text-primary-fixed mb-6">CodeKap</h3>
+<p class="text-body-md text-on-surface-variant mb-8">Architecting the future of enterprise software with precision and purpose.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-accent-gold hover:text-white hover:border-accent-gold transition-all duration-300" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.761 0 5-2.239 5-5v-14c0-2.761-2.239-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path></svg>
+</a>
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-accent-gold hover:text-white hover:border-accent-gold transition-all duration-300" href="#">
+<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"></path></svg>
+</a>
+</div>
+</div>
+<div>
+<h4 class="text-label-sm font-label-sm uppercase tracking-widest text-primary mb-6">Explore</h4>
+<ul class="space-y-4">
+<li><a class="text-body-md text-on-surface-variant hover:text-accent-gold hover:translate-x-1 transition-all duration-200 inline-block" href="#">Services</a></li>
+<li><a class="text-body-md text-on-surface-variant hover:text-accent-gold hover:translate-x-1 transition-all duration-200 inline-block" href="#">Case Studies</a></li>
+<li><a class="text-body-md text-accent-gold inline-block" href="#">About Us</a></li>
+<li><a class="text-body-md text-on-surface-variant hover:text-accent-gold hover:translate-x-1 transition-all duration-200 inline-block" href="#">Pricing</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-label-sm font-label-sm uppercase tracking-widest text-primary mb-6">Legal</h4>
+<ul class="space-y-4">
+<li><a class="text-body-md text-on-surface-variant hover:text-accent-gold hover:translate-x-1 transition-all duration-200 inline-block" href="#">Privacy Policy</a></li>
+<li><a class="text-body-md text-on-surface-variant hover:text-accent-gold hover:translate-x-1 transition-all duration-200 inline-block" href="#">Terms of Service</a></li>
+<li><a class="text-body-md text-on-surface-variant hover:text-accent-gold hover:translate-x-1 transition-all duration-200 inline-block" href="#">Cookie Policy</a></li>
+<li><span class="text-body-md text-on-surface-variant">Legal Name: CodeKap Enterprise Solutions Pvt Ltd</span></li>
+</ul>
+</div>
+<div>
+<h4 class="text-label-sm font-label-sm uppercase tracking-widest text-primary mb-6">Contact</h4>
+<address class="not-italic space-y-4 text-body-md text-on-surface-variant">
+<p>Level 8, Tech Plaza<br/>New Delhi, India 110001</p>
+<p>hello@codekap.tech</p>
+<p>+91 (011) 4567 8910</p>
+</address>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-gutter mt-20 pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-body-md text-on-surface-variant text-sm">© 2024 CodeKap Technologies. All rights reserved. CIN: U72900DL2024PTC123456</p>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-success-emerald animate-pulse"></span>
+<span class="text-label-sm font-label-sm uppercase text-on-surface-variant">Systems Operational</span>
+</div>
+</div>
+</footer>
+<script>
+        // Simple micro-interaction for cards on hover
+        document.querySelectorAll('.group').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-4px)';
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+            });
+        });
+
+        // Sticky Header Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-lg');
+            } else {
+                nav.classList.remove('shadow-lg');
+            }
+        });
+    </script>
+</body></html>

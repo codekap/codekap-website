@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Services | CodeKap Technologies</title>
+<meta content="Explore CodeKap's core technology pillars: Web, Mobile, Marketing, Branding, SaaS, and AI Automation." name="description"/>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Hanken+Grotesk:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Configuration -->
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary-fixed": "#f9debf",
+                    "primary-fixed": "#dce2f7",
+                    "on-tertiary-container": "#968065",
+                    "on-primary-fixed": "#141b2b",
+                    "tertiary": "#000000",
+                    "error": "#ba1a1a",
+                    "accent-gold-light": "#E6C76A",
+                    "surface-container-low": "#f6f3f4",
+                    "on-surface-variant": "#45464c",
+                    "on-surface": "#1b1b1d",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#dcd9db",
+                    "on-secondary-container": "#626567",
+                    "on-primary-container": "#7d8497",
+                    "on-tertiary-fixed-variant": "#55442d",
+                    "primary-fixed-dim": "#c0c6db",
+                    "inverse-on-surface": "#f3f0f1",
+                    "surface-variant": "#e5e2e3",
+                    "tertiary-container": "#261906",
+                    "primary": "#000000",
+                    "outline-variant": "#c6c6cd",
+                    "tertiary-fixed-dim": "#dcc2a4",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#e5e2e3",
+                    "outline": "#76777d",
+                    "accent-gold": "#D4AF37",
+                    "surface-bright": "#fcf8fa",
+                    "background": "#fcf8fa",
+                    "success-emerald": "#10B981",
+                    "secondary-fixed": "#e0e3e5",
+                    "surface-container-high": "#eae7e9",
+                    "primary-container": "#141b2b",
+                    "on-secondary-fixed-variant": "#444749",
+                    "surface-tint": "#575e70",
+                    "surface": "#fcf8fa",
+                    "on-secondary": "#ffffff",
+                    "inverse-surface": "#303031",
+                    "on-primary-fixed-variant": "#404758",
+                    "surface-container": "#f0edee",
+                    "inverse-primary": "#c0c6db",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed": "#191c1e",
+                    "on-tertiary-fixed": "#261906",
+                    "on-tertiary": "#ffffff",
+                    "text-muted": "#4B5563",
+                    "on-error-container": "#93000a",
+                    "on-background": "#1b1b1d",
+                    "on-error": "#ffffff",
+                    "secondary-fixed-dim": "#c4c7c9",
+                    "secondary": "#5c5f61",
+                    "secondary-container": "#e0e3e5",
+                    "border-subtle": "#E5E7EB"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "stack-lg": "3rem",
+                    "gutter": "2rem",
+                    "section-padding": "8rem",
+                    "stack-sm": "0.5rem",
+                    "stack-md": "1.5rem",
+                    "container-max": "1280px"
+            },
+            "fontFamily": {
+                    "body-md": ["Inter"],
+                    "headline-md": ["Hanken Grotesk"],
+                    "headline-xl": ["Hanken Grotesk"],
+                    "body-lg": ["Inter"],
+                    "display-lg": ["Hanken Grotesk"],
+                    "label-sm": ["Inter"],
+                    "display-lg-mobile": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .service-card-reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .service-card-reveal {
+                opacity: 1 !important;
+                transform: none !important;
+                transition: none !important;
+            }
+            .group:hover {
+                transform: none !important;
+            }
+        }
+        .service-card-reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .glass-nav {
+            background: rgba(252, 248, 250, 0.8);
+            backdrop-filter: blur(12px);
+        }
+        .service-hover-card {
+            transition: all 0.3s ease-in-out;
+        }
+        .service-hover-card:hover {
+            transform: translateY(-8px);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-accent-gold/30">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-50 glass-nav border-b border-outline-variant/30">
+<div class="max-w-container-max mx-auto px-gutter flex justify-between items-center h-20 transition-all duration-300" id="main-nav">
+<a class="text-headline-md font-headline-md font-bold text-primary flex items-center gap-2" href="/">
+            CodeKap
+        </a>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all" href="#">Services</a>
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all" href="#">Case Studies</a>
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all" href="#">About</a>
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all" href="#">Pricing</a>
+<a class="text-label-sm font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-primary transition-all" href="#">Process</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-3 text-label-sm font-label-sm uppercase tracking-wider transition-all hover:opacity-90 active:scale-95">
+            Get Started
+        </button>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<header class="relative py-section-padding overflow-hidden">
+<div class="max-w-container-max mx-auto px-gutter relative z-10">
+<div class="max-w-3xl">
+<span class="inline-block py-1 px-3 mb-6 border border-accent-gold text-accent-gold text-label-sm uppercase tracking-widest font-label-sm rounded-full">
+                    Enterprise Solutions
+                </span>
+<h1 class="font-display-lg text-display-lg mb-8 leading-tight">
+                    Six Core Pillars of <span class="text-accent-gold">Digital Transformation.</span>
+</h1>
+<p class="text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+                    We bridge the gap between creative startup agility and corporate reliability. Our services are engineered to scale, secure, and succeed in the modern global economy.
+                </p>
+</div>
+</div>
+</header>
+<!-- 01 Website Development -->
+<section class="py-section-padding bg-surface-container-lowest overflow-hidden">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div class="order-2 md:order-1 service-card-reveal">
+<div class="aspect-square bg-cover bg-center shadow-2xl grayscale hover:grayscale-0 transition-all duration-700 service-hover-card hover:shadow-xl" data-alt="A clean and professional workspace featuring high-end monitors showing complex web code and architectural diagrams." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBbrydlJMplPhf26F60PxBhx71_P_OeF_dOtSnDMLhDks0MQgb2A-8YDiUwmHDfJUt0l9peb2UrGn8ycFmkmyJq4ECMmiIXsse3i3Pt2CC48uULCNYzPsOTQKJ6MzWj8LHXnQsaUOpQGULutJ0FSMkxu2duCzn17ivl17Nvtd6HhjWKMnFVk5TXoeRbLaAn0irxCMhHML-hbLR3OWOb0DrHBFsrgb35mx88HCPHejrBvYvtvZmytvthXTNuw_uhVFbBhVdrWCHIrlGT')"></div>
+</div>
+<div class="order-1 md:order-2 space-y-stack-md service-card-reveal group">
+<span class="text-accent-gold font-bold text-headline-md opacity-20 block transition-transform duration-300 group-hover:scale-110 origin-left">01</span>
+<h2 class="font-headline-xl text-headline-xl">Website Development</h2>
+<p class="text-body-lg text-on-surface-variant">
+                    High-performance digital experiences built for scale. We specialize in headless architectures, ultra-fast loading speeds, and security-first infrastructures that handle millions of requests without breaking a sweat.
+                </p>
+<div class="flex flex-wrap gap-2 pt-4">
+<span class="bg-surface-container text-on-surface-variant text-label-sm px-4 py-2 rounded-full font-label-sm uppercase transition-colors duration-300 hover:bg-accent-gold hover:text-white cursor-default">React</span>
+<span class="bg-surface-container text-on-surface-variant text-label-sm px-4 py-2 rounded-full font-label-sm uppercase transition-colors duration-300 hover:bg-accent-gold hover:text-white cursor-default">Next.js</span>
+<span class="bg-surface-container text-on-surface-variant text-label-sm px-4 py-2 rounded-full font-label-sm uppercase transition-colors duration-300 hover:bg-accent-gold hover:text-white cursor-default">Node.js</span>
+<span class="bg-surface-container text-on-surface-variant text-label-sm px-4 py-2 rounded-full font-label-sm uppercase transition-colors duration-300 hover:bg-accent-gold hover:text-white cursor-default">AWS</span>
+</div>
+<div class="pt-8">
+<button class="border border-primary text-primary px-8 py-4 text-label-sm font-label-sm uppercase tracking-widest hover:bg-accent-gold hover:border-accent-gold hover:text-white transition-all duration-300">Request Proposal</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 02 Mobile App Development -->
+<section class="py-section-padding bg-background overflow-hidden">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div class="space-y-stack-md service-card-reveal group">
+<span class="text-accent-gold font-bold text-headline-md opacity-20 block transition-transform duration-300 group-hover:scale-110 origin-left">02</span>
+<h2 class="font-headline-xl text-headline-xl">Mobile App Development</h2>
+<p class="text-body-lg text-on-surface-variant">
+                    Native and cross-platform applications that live in your users' pockets. Our approach prioritizes fluid UX, offline capabilities, and seamless integration with hardware ecosystems.
+                </p>
+<div class="flex flex-wrap gap-2 pt-4">
+<span class="bg-surface-container text-on-surface-variant text-label-sm px-4 py-2 rounded-full font-label-sm uppercase transition-colors duration-300 hover:bg-accent-gold hover:text-white cursor-default">Flutter</span>
+<span class="bg-surface-container text-on-surface-variant text-label-sm px-4 py-2 rounded-full font-label-sm uppercase transition-colors duration-300 hover:bg-accent-gold hover:text-white cursor-default">Swift</span>
+<span class="bg-surface-container text-on-surface-variant text-label-sm px-4 py-2 rounded-full font-label-sm uppercase transition-colors duration-300 hover:bg-accent-gold hover:text-white cursor-default">Kotlin</span>
+<span class="bg-surface-container text-on-surface-variant text-label-sm px-4 py-2 rounded-full font-label-sm uppercase transition-colors duration-300 hover:bg-accent-gold hover:text-white cursor-default">Firebase</span>
+</div>
+<div class="pt-8">
+<button class="border border-primary text-primary px-8 py-4 text-label-sm font-label-sm uppercase tracking-widest hover:bg-accent-gold hover:border-accent-gold hover:text-white transition-all duration-300">Request Proposal</button>
+</div>
+</div>
+<div class="service-card-reveal">
+<div class="aspect-[4/5] bg-cover bg-center border-l-4 border-accent-gold service-hover-card hover:shadow-xl" data-alt="A macro shot of a sleek smartphone displaying a beautifully designed banking app interface." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuALdPUqFaYfQ9kq6MTXMIaq4PcQZ000fwBiBqctmMVI3zbrzQHRsHFCpk_mqPXNSCCcwHa79kdZ7UpWhOz1MhGF-DI0dxhafmXorywHXX6xE9pTjymrsztZDUBVEMTzy0s7qSjASfxdUVn3IKAMTHEXxtQlPp_-Adyp4ZUyWSWomaZcO13r3FMIlCxCnFbFNVyW3RYEJomSV191NOrPs32fGcfQuxtRaojIzUfJ4E_0otXdQz2Tp-RKBD7qLt7hgMy9eYWZ00XACWZJ')"></div>
+</div>
+</div>
+</section>
+<!-- 03 Digital Marketing -->
+<section class="py-section-padding bg-surface-container-low overflow-hidden">
+<div class="max-w-container-max mx-auto px-gutter">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-end mb-20 service-card-reveal">
+<div class="md:col-span-8 space-y-stack-md group">
+<span class="text-accent-gold font-bold text-headline-md opacity-20 block transition-transform duration-300 group-hover:scale-110 origin-left">03</span>
+<h2 class="font-headline-xl text-headline-xl">Digital Marketing</h2>
+<p class="text-body-lg text-on-surface-variant max-w-xl">
+                        Data-driven growth strategies that convert. We don't just generate traffic; we orchestrate ecosystems that nurture leads and maximize customer lifetime value.
+                    </p>
+</div>
+<div class="md:col-span-4 flex justify-end">
+<button class="bg-accent-gold text-white px-10 py-5 text-label-sm font-label-sm uppercase tracking-widest hover:bg-primary transition-colors duration-300">Request Proposal</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="p-8 bg-white border border-outline-variant/30 hover:border-accent-gold transition-all duration-300 service-hover-card hover:shadow-xl group service-card-reveal">
+<span class="material-symbols-outlined text-accent-gold text-4xl mb-6 block transition-transform duration-300 group-hover:scale-110">analytics</span>
+<h3 class="font-headline-md text-headline-md mb-4">Precision SEO</h3>
+<p class="text-on-surface-variant">Dominating search landscapes through technical excellence and authoritative content clustering.</p>
+</div>
+<div class="p-8 bg-white border border-outline-variant/30 hover:border-accent-gold transition-all duration-300 service-hover-card hover:shadow-xl group service-card-reveal">
+<span class="material-symbols-outlined text-accent-gold text-4xl mb-6 block transition-transform duration-300 group-hover:scale-110">ads_click</span>
+<h3 class="font-headline-md text-headline-md mb-4">Paid Performance</h3>
+<p class="text-on-surface-variant">High-ROAS campaigns across LinkedIn, Google, and Meta, optimized for enterprise B2B conversion.</p>
+</div>
+<div class="p-8 bg-white border border-outline-variant/30 hover:border-accent-gold transition-all duration-300 service-hover-card hover:shadow-xl group service-card-reveal">
+<span class="material-symbols-outlined text-accent-gold text-4xl mb-6 block transition-transform duration-300 group-hover:scale-110">group</span>
+<h3 class="font-headline-md text-headline-md mb-4">Account Based</h3>
+<p class="text-on-surface-variant">Hyper-targeted marketing designed to penetrate specific high-value accounts and stakeholders.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 04 Branding & Design -->
+<section class="py-section-padding bg-white relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/3 h-full bg-accent-gold/5 -skew-x-12 translate-x-1/2"></div>
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-2 gap-20 items-center relative z-10">
+<div class="order-2 md:order-1 service-card-reveal">
+<div class="aspect-video bg-cover bg-center service-hover-card hover:shadow-xl" data-alt="A minimalist design studio with large mood boards and high-quality printed typography samples." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCiOL4e6WDcJi9m1xH6AJkhp1tjXoeHG0N5VffAnsFCzwbWDQ2GtAHhareMdp-qAcR0SvOn0FSz7NqDYu9fCJ0-QfvkEXvQHlxSn0NYcS6m7Q_meuDKxf3sU4YJGEsjOq9jv3MWNwgIC5ABXFIsh9xDTNp6DnjLh2Cuh2DE9Ca1JRDGA1NUMeUiYnnXUqv4VSuZToBujq7rp_tMa6uUykcprUa6Kglztci-yJ0mQLHNN4QnWpYCAd-jmVmIfN2Yc6WE4c7-5PVh5Taa')"></div>
+</div>
+<div class="order-1 md:order-2 space-y-stack-md service-card-reveal group">
+<span class="text-accent-gold font-bold text-headline-md opacity-20 block transition-transform duration-300 group-hover:scale-110 origin-left">04</span>
+<h2 class="font-headline-xl text-headline-xl">Branding &amp; Design</h2>
+<p class="text-body-lg text-on-surface-variant">
+                    Visual identities that command respect. We craft "Quiet Luxury" for the SaaS world—relying on precise alignment, subtle depth, and premium finishes to communicate authority.
+                </p>
+<ul class="space-y-4 pt-4">
+<li class="flex items-center gap-3 group/item">
+<span class="material-symbols-outlined text-accent-gold transition-transform duration-300 group-hover/item:scale-110" data-weight="fill">check_circle</span>
+<span class="font-medium">Visual Identity Systems</span>
+</li>
+<li class="flex items-center gap-3 group/item">
+<span class="material-symbols-outlined text-accent-gold transition-transform duration-300 group-hover/item:scale-110" data-weight="fill">check_circle</span>
+<span class="font-medium">UX/UI Design Systems</span>
+</li>
+<li class="flex items-center gap-3 group/item">
+<span class="material-symbols-outlined text-accent-gold transition-transform duration-300 group-hover/item:scale-110" data-weight="fill">check_circle</span>
+<span class="font-medium">Strategic Brand Architecture</span>
+</li>
+</ul>
+<div class="pt-8">
+<button class="border border-primary text-primary px-8 py-4 text-label-sm font-label-sm uppercase tracking-widest hover:bg-accent-gold hover:border-accent-gold hover:text-white transition-all duration-300">Request Proposal</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 05 SaaS Development -->
+<section class="py-section-padding bg-primary text-on-primary overflow-hidden">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-2 gap-20 items-center">
+<div class="space-y-stack-md service-card-reveal group">
+<span class="text-accent-gold font-bold text-headline-md opacity-50 block transition-transform duration-300 group-hover:scale-110 origin-left">05</span>
+<h2 class="font-headline-xl text-headline-xl">SaaS Development</h2>
+<p class="text-body-lg text-on-primary/80">
+                    From MVP to Market Leader. We build multi-tenant architectures, robust API ecosystems, and subscription billing engines that empower your business model.
+                </p>
+<div class="grid grid-cols-2 gap-6 pt-6">
+<div class="border border-on-primary/20 p-6 transition-all duration-300 hover:border-accent-gold hover:-translate-y-1">
+<div class="text-accent-gold text-headline-md font-bold mb-2">99.9%</div>
+<div class="text-label-sm uppercase tracking-tighter opacity-60">Uptime Reliability</div>
+</div>
+<div class="border border-on-primary/20 p-6 transition-all duration-300 hover:border-accent-gold hover:-translate-y-1">
+<div class="text-accent-gold text-headline-md font-bold mb-2">Multi-Cloud</div>
+<div class="text-label-sm uppercase tracking-tighter opacity-60">Deployment Options</div>
+</div>
+</div>
+<div class="pt-8">
+<button class="bg-white text-primary px-8 py-4 text-label-sm font-label-sm uppercase tracking-widest hover:bg-accent-gold hover:text-white transition-all duration-300">Request Proposal</button>
+</div>
+</div>
+<div class="service-card-reveal">
+<div class="aspect-square bg-cover bg-center opacity-80 mix-blend-screen transition-all duration-500 hover:scale-105" data-alt="A complex network visualization of interconnected data points." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCaTzq6Z635cDWZ9DGglKZhUmQmaO2xDLDZacm7aovn5pgNptl4o3RpFwoDFOPXpZ-0LCdEm_0Xe4r8qjzFyemdvB0mnDlcQQUTZAH3S6V5YCf3jrMP4C7LfTHJ1TJKBBCNbZV80AtGLfr2pfb9PhWXw4mZhTjdqAGtgfS5Pa8hMq8RrZ1EnKa1dzKCjuEOPQgzBajyEe1RMwmydxj4qyin6KOlIeZbScRienTh9GKT5z_a7zb0I9xkN4AfqDNG2PSLEt4ugyC0Nh0B')"></div>
+</div>
+</div>
+</section>
+<!-- 06 AI Automation -->
+<section class="py-section-padding bg-background overflow-hidden relative">
+<div class="max-w-container-max mx-auto px-gutter relative z-10">
+<div class="max-w-2xl mx-auto text-center mb-20 service-card-reveal group">
+<span class="text-accent-gold font-bold text-headline-md opacity-20 block transition-transform duration-300 group-hover:scale-110">06</span>
+<h2 class="font-headline-xl text-headline-xl mb-6">AI &amp; Automation</h2>
+<p class="text-body-lg text-on-surface-variant">
+                    Operational efficiency through intelligent agents. We integrate LLMs and robotic process automation to eliminate manual friction and unlock exponential productivity.
+                </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4 items-stretch">
+<div class="md:col-span-2 p-10 bg-white border border-outline-variant/30 flex flex-col justify-between transition-all duration-300 service-hover-card hover:shadow-xl group service-card-reveal">
+<div>
+<span class="material-symbols-outlined text-accent-gold text-5xl mb-6 block transition-transform duration-300 group-hover:scale-110 origin-left">smart_toy</span>
+<h3 class="font-headline-md text-headline-md mb-4">Custom LLM Training</h3>
+<p class="text-on-surface-variant">Proprietary AI models trained on your private enterprise data for secure, internal insights.</p>
+</div>
+<div class="mt-8 text-label-sm font-bold uppercase tracking-widest border-b border-accent-gold self-start cursor-pointer hover:text-accent-gold transition-colors">Learn More</div>
+</div>
+<div class="md:col-span-2 p-10 bg-surface-container-low border border-outline-variant/30 flex flex-col justify-between transition-all duration-300 service-hover-card hover:shadow-xl group service-card-reveal">
+<div>
+<span class="material-symbols-outlined text-accent-gold text-5xl mb-6 block transition-transform duration-300 group-hover:scale-110 origin-left">auto_awesome</span>
+<h3 class="font-headline-md text-headline-md mb-4">Workflow Automation</h3>
+<p class="text-on-surface-variant">Seamless integration across your entire tech stack to automate repetitive cross-departmental tasks.</p>
+</div>
+<div class="mt-8 text-label-sm font-bold uppercase tracking-widest border-b border-accent-gold self-start cursor-pointer hover:text-accent-gold transition-colors">Learn More</div>
+</div>
+</div>
+<div class="mt-12 text-center service-card-reveal">
+<button class="bg-primary text-on-primary px-12 py-5 text-label-sm font-label-sm uppercase tracking-widest hover:bg-accent-gold transition-all duration-300">Start Your AI Journey</button>
+</div>
+</div>
+<!-- Decorative Background Element -->
+<div class="absolute -bottom-20 -left-20 w-96 h-96 bg-accent-gold/5 rounded-full blur-3xl"></div>
+</section>
+<!-- Final CTA -->
+<section class="py-section-padding bg-surface-container-highest">
+<div class="max-w-container-max mx-auto px-gutter text-center service-card-reveal">
+<div class="max-w-3xl mx-auto space-y-stack-md">
+<h2 class="font-headline-xl text-headline-xl">Ready to engineer your future?</h2>
+<p class="text-body-lg text-on-surface-variant">
+                    Our consultants are ready to help you navigate the complexity of the digital landscape with enterprise-grade solutions.
+                </p>
+<div class="flex flex-col md:flex-row justify-center gap-6 pt-10">
+<button class="bg-accent-gold text-white px-10 py-5 text-label-sm font-label-sm uppercase tracking-widest hover:bg-primary hover:shadow-lg transition-all duration-300">Request a Proposal</button>
+<button class="border border-primary text-primary px-10 py-5 text-label-sm font-label-sm uppercase tracking-widest hover:bg-accent-gold hover:border-accent-gold hover:text-white transition-all duration-300">Schedule a Call</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant w-full py-section-padding">
+<div class="max-w-container-max mx-auto px-gutter grid grid-cols-1 md:grid-cols-4 gap-stack-lg">
+<div class="space-y-6">
+<h3 class="text-headline-md font-headline-md text-primary">CodeKap</h3>
+<p class="text-on-surface-variant text-body-md pr-4">
+                Enterprise-grade technology solutions for the growth-driven organization.
+            </p>
+<div class="flex gap-4">
+<a class="text-on-surface-variant hover:text-accent-gold transition-colors" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="text-on-surface-variant hover:text-accent-gold transition-colors" href="#">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-label-sm uppercase tracking-widest">Solutions</h4>
+<ul class="space-y-4 text-on-surface-variant">
+<li><a class="hover:text-accent-gold transition-all hover:translate-x-1 inline-block" href="#">Web Platforms</a></li>
+<li><a class="hover:text-accent-gold transition-all hover:translate-x-1 inline-block" href="#">Mobile Apps</a></li>
+<li><a class="hover:text-accent-gold transition-all hover:translate-x-1 inline-block" href="#">SaaS Engines</a></li>
+<li><a class="hover:text-accent-gold transition-all hover:translate-x-1 inline-block" href="#">AI Solutions</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-label-sm uppercase tracking-widest">Company</h4>
+<ul class="space-y-4 text-on-surface-variant">
+<li><a class="hover:text-accent-gold transition-all hover:translate-x-1 inline-block" href="#">About CodeKap</a></li>
+<li><a class="hover:text-accent-gold transition-all hover:translate-x-1 inline-block" href="#">Our Process</a></li>
+<li><a class="hover:text-accent-gold transition-all hover:translate-x-1 inline-block" href="#">Case Studies</a></li>
+<li><a class="hover:text-accent-gold transition-all hover:translate-x-1 inline-block" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold mb-6 text-label-sm uppercase tracking-widest">Legal</h4>
+<ul class="space-y-4 text-on-surface-variant">
+<li><a class="hover:text-accent-gold transition-all hover:translate-x-1 inline-block" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-accent-gold transition-all hover:translate-x-1 inline-block" href="#">Terms of Service</a></li>
+<li><a class="hover:text-accent-gold transition-all hover:translate-x-1 inline-block" href="#">Cookie Policy</a></li>
+<li class="text-sm opacity-60">Legal Name: CodeKap Enterprise Solutions Pvt Ltd</li>
+</ul>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-gutter mt-20 pt-8 border-t border-outline-variant/30 text-center text-on-surface-variant opacity-60">
+<p>© 2024 CodeKap Technologies. All rights reserved. CIN: U72900DL2024PTC123456</p>
+</div>
+</footer>
+<script>
+    // Intersection Observer for Reveal Animation
+    const observerOptions = {
+        threshold: 0.15,
+        rootMargin: "0px 0px -50px 0px"
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('active');
+                // Optional: Unobserve after animating in
+                // observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('.service-card-reveal').forEach(el => {
+        observer.observe(el);
+    });
+
+    // Navigation scroll effect
+    window.addEventListener('scroll', () => {
+        const navContainer = document.getElementById('main-nav');
+        if (window.scrollY > 20) {
+            navContainer.classList.remove('h-20');
+            navContainer.classList.add('h-16');
+        } else {
+            navContainer.classList.remove('h-16');
+            navContainer.classList.add('h-20');
+        }
+    });
+</script>
+</body></html>
